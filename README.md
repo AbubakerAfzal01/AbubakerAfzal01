@@ -175,3 +175,4 @@ Explore my repositories for **web applications, desktop projects, experiments, l
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
 </div>
+  <img src="https://img.shields.io/badge/📖_View_Full_Cheat_Sheet-GitHub_Gist-181717?style=for-the-badge&logo=github" alt="View full HTML & CSS cheat sheet on GitHub Gist">
